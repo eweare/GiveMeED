@@ -2,7 +2,7 @@
 name = "export_insitu"
 version = "2.0.0"
 authors = [
-  { name="Benjamin L Weare", email="benjamin.weare1@nottingham.ac.uk" }]
+  { name="Emma Weare", email="emma.weare@nottingham.ac.uk" }]
 description = "Python to export InSitu data from DigitalMicrograph."
 requires-python = ">=3.9"
 classifiers = [
@@ -24,7 +24,7 @@ keywords = ["TEM", "diffraction", "microscopy","electron microscopy"]
 depedancies = []
 
 [project.urls]
-  repository = "https://github.com/benweare/GiveMeED"
+  repository = "https://github.com/eweare/GiveMeED"
 
 [build-system]
 requires = ["hatchling>=1.28"]

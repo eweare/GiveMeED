@@ -1,6 +1,6 @@
 /* 
  Go2Alpha
- BLW @NMRC
+ EW @NMRC
 
  This script creates a UI in DigitalMicrograph that helps tilting the stage for setting eucentric height.
  Two angles can be defined, "Alpha 1" and "Alpha 2" in degrees. Pressing the correspinding button will move the 
