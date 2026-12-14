@@ -4,7 +4,7 @@ GiveMeElectronDiffraction
 GiveMeElectron Diffraction (GMED) is a DigitalMicrograph script
 for collecting 3DED data.
 
-Author: B L Weare (2026) 
+Author: E Weare (2026) 
 URL: https://github.com/benweare/GiveMeED
 
 Associated preprint: http://arxiv.org/abs/2507.10247

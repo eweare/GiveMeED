@@ -3,7 +3,7 @@ Module to handle In-Situ datasets automatically.
 
 Allows importing as a stack, and exporting.
 '''
-# BLW @ nmRC, 24-04-2026.
+# EW @ nmRC, 24-04-2026.
 
 
 import DigitalMicrograph as DM

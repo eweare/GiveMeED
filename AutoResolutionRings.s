@@ -1,6 +1,6 @@
 // Automatic Resolution Rings 
 // 14-04-26
-// B L Weare, @NMRC
+// E Weare, @NMRC
 // Draws a standard set of resolution rings on the front image
 // Can tweak how many rings & diameter by editing the matrix
 // Angstroms to nm-1
